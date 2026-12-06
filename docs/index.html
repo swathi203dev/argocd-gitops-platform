@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitOps Deployment Platform</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#e5e7eb;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:65px 10%;background:linear-gradient(120deg,#102b50,#075985)}
+h1{font-size:40px;margin:10px 0}
+header p{color:#dbeafe;font-size:18px}
+main{max-width:1050px;margin:auto;padding:30px 22px}
+h2{color:#38bdf8;margin-top:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#172338;border:1px solid #334155;border-radius:12px;padding:22px}
+.card h3{color:#7dd3fc}
+.card p{color:#cbd5e1}
+a{color:#7dd3fc}
+.tag{display:inline-block;background:#164e63;padding:7px 12px;margin:5px;border-radius:20px}
+footer{text-align:center;padding:30px;color:#94a3b8}
+</style>
+</head>
+<body>
+<header>
+<p>CLOUD & PLATFORM ENGINEERING</p>
+<h1>End-to-End GitOps Deployment Platform</h1>
+<p>Automated Kubernetes continuous delivery using GitHub and Argo CD.</p>
+<span class="tag">Kubernetes</span>
+<span class="tag">Argo CD</span>
+<span class="tag">GitHub</span>
+<span class="tag">Docker</span>
+</header>
+<main>
+<h2>Project Overview</h2>
+<p>A GitOps platform where Git repositories act as the source of truth for Kubernetes application deployments.</p>
+
+<h2>Architecture</h2>
+<div class="grid">
+<div class="card"><h3>GitHub</h3><p>Stores application configuration and Kubernetes manifests.</p></div>
+<div class="card"><h3>Argo CD</h3><p>Monitors Git repositories and reconciles Kubernetes resources.</p></div>
+<div class="card"><h3>Kubernetes</h3><p>Runs and maintains the desired application state.</p></div>
+<div class="card"><h3>Continuous Delivery</h3><p>Automatically synchronizes approved Git changes.</p></div>
+</div>
+
+<h2>Project Components</h2>
+<ul>
+<li>Argo CD installation and configuration</li>
+<li>GitHub repository integration</li>
+<li>Kubernetes Deployment and Service</li>
+<li>Automated synchronization</li>
+<li>Self-healing and pruning</li>
+<li>Deployment monitoring and rollback</li>
+</ul>
+
+<h2>Technology Stack</h2>
+<div>
+<span class="tag">Kubernetes</span>
+<span class="tag">Argo CD</span>
+<span class="tag">Git</span>
+<span class="tag">GitHub</span>
+<span class="tag">Docker</span>
+<span class="tag">YAML</span>
+<span class="tag">Linux</span>
+</div>
+
+<h2>Source Code</h2>
+<p><a href="https://github.com/swathi203dev/argocd-gitops-platform">View GitHub Repository</a></p>
+
+<p><strong>Environment:</strong> Local Docker Desktop Kubernetes cluster.</p>
+<p><strong>Note:</strong> This website documents the project. The Argo CD dashboard and Kubernetes workloads run locally.</p>
+</main>
+<footer>DevOps Portfolio | GitOps Engineering Project</footer>
+</body>
+</html>
